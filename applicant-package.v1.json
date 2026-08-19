@@ -1,0 +1,9 @@
+{
+  "applicationDraft": "inputs/application-draft.v3.json",
+  "kind": "programmable-applicant-package-pointer",
+  "reviewPackage": "inputs/review-package",
+  "schemaVersion": "1.0.0",
+  "securityAssessment": "inputs/security-assessment.v1.json",
+  "securityEvidenceBindings": "inputs/security-evidence-bindings.v1.json",
+  "submissionV2": "submission-v2/submission.v2.json"
+}
